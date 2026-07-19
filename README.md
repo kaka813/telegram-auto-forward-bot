@@ -45,19 +45,19 @@
 
 ### 1. 任务控制面板
 
-![转载机器人任务控制面板](assets/01-dashboard.jpg)
+![转载机器人任务控制面板](01-dashboard.jpg)
 
 控制面板展示创建任务、来源与目标、检测测试和实时运行等入口。
 
 ### 2. 机器人资料页
 
-![Telegram转载机器人资料页](assets/02-bot-profile.jpg)
+![Telegram转载机器人资料页](02-bot-profile.jpg)
 
 通过资料页可核对机器人名称和用户名，避免进入相似账号。
 
 ### 3. Telegram公开入口
 
-![转载机器人公开入口](assets/03-public-entry.jpg)
+![转载机器人公开入口](03-public-entry.jpg)
 
 从公开入口进入后，请再次确认用户名为 @zhuanzai11bot。
 
@@ -93,5 +93,3 @@
 ## 免责声明
 
 请遵守 Telegram 规则、版权法律和所在地区的适用法律。使用者应自行确认内容授权、频道权限和发布合规性。功能、限制和界面可能随机器人版本变化，请以 @zhuanzai11bot 内的最新提示为准。本仓库不承诺服务持续可用，也不提供任何敏感凭据。
-# telegram-auto-forward-bot
-Telegram频道自动转载工具，适合频道主进行内容同步、自动转发和频道运营。
